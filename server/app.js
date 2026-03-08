@@ -4,6 +4,7 @@ const bodyParser = require("body-parser");
 const cookieParser = require("cookie-parser");
 const fileUpload = require("express-fileupload");
 const userRouter = require("./routes/userRoute");
+const noteRouter = require("./routes/noteRoute");
 
 const app = express();
 
@@ -17,6 +18,7 @@ app.use(cookieParser());
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use('/api/user', userRouter);
 app.use(fileUpload());
+app.use('/api/notes', noteRouter);
 
 // deployment
 __dirname = path.resolve();

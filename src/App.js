@@ -8,6 +8,7 @@ import Loading from "./pages/Header";
 import Partners from "./pages/Partners";
 import Properties from "./pages/Properties";
 import Subscribe from "./pages/Subscribe";
+import Notes from "./pages/Notes";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         <Developers />
         <Join />
         <Subscribe />
+        <Notes />
         <Footer />
       </BrowserRouter>
     </>
