@@ -17,7 +17,7 @@ A secure crypto payment system that allows users to pay rent or make deposits us
 ### Clone
 
 ```
-   git clone <repo_url>
+   git clone https://github.com/Phosah/Notes-manager
 ```
 
 ### Install dependencies
